@@ -8,10 +8,29 @@ I'm a Computer Engineering and Digital Technology (CEDT) student at **Chulalongk
 
 ### Projects
 
-- **[Math Map Matthayom](https://math-map-matthayom.vercel.app/)** ([source](https://github.com/p2sk8/math-map-matthayom)): secondary-school maths lessons and practice, linked by a roadmap of how topics connect. I led a team of 3. It reached the regional round of the 27th National Software Contest.<br><img src="https://img.shields.io/badge/React-163673?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Tailwind%20CSS-163673?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Express-163673?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/MongoDB-163673?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
-- **[Elf The Savior](https://ahcarus.itch.io/elf-the-savior-extricate-the-lost-paradise)** ([video](https://youtu.be/ZH4_q59HBiM)): a 2.5D Unity game about ocean pollution. I led a team of 3 to the national final of the 26th National Software Contest, 1 of 17 teams.<br><img src="https://img.shields.io/badge/Unity-163673?style=flat-square&logo=unity&logoColor=white" alt="Unity"> <img src="https://img.shields.io/badge/C%23-163673?style=flat-square&logo=dotnet&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/Blender-163673?style=flat-square&logo=blender&logoColor=white" alt="Blender">
-- **[In My Life](https://in-my-life.p2sk8.workers.dev/)** ([source](https://github.com/p2sk8/in-my-life)): my everyday tools in one web app, including an expenses tracker, todos and a calendar. Built with an AI coding agent.<br><img src="https://img.shields.io/badge/TypeScript-163673?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/TanStack%20Start-163673?style=flat-square&logo=tanstack&logoColor=white" alt="TanStack Start"> <img src="https://img.shields.io/badge/Tailwind%20CSS-163673?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Supabase-163673?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Cloudflare%20Workers-163673?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
-- **[Pics Paradise](https://p2sk8.github.io/Pics-Paradise/)** ([source](https://github.com/p2sk8/Pics-Paradise)): an image gallery inspired by Unsplash, where you can browse, search and download photos. My first React project, from 2023.<br><img src="https://img.shields.io/badge/React-163673?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/TypeScript-163673?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React%20Router-163673?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router">
+#### [Math Map Matthayom](https://math-map-matthayom.vercel.app/) · [Source](https://github.com/p2sk8/math-map-matthayom)
+
+Secondary-school maths lessons and practice, linked by a roadmap of topics.<br>Led a team of 3 to the regional round of the 27th National Software Contest.
+
+<img src="https://img.shields.io/badge/React-163673?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Tailwind%20CSS-163673?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Express-163673?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/MongoDB-163673?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+
+#### [Elf The Savior](https://ahcarus.itch.io/elf-the-savior-extricate-the-lost-paradise) · [Video](https://youtu.be/ZH4_q59HBiM)
+
+A 2.5D Unity game about ocean pollution.<br>Led a team of 3 to the national final of the 26th National Software Contest.
+
+<img src="https://img.shields.io/badge/Unity-163673?style=flat-square&logo=unity&logoColor=white" alt="Unity"> <img src="https://img.shields.io/badge/C%23-163673?style=flat-square&logo=dotnet&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/Blender-163673?style=flat-square&logo=blender&logoColor=white" alt="Blender">
+
+#### [In My Life](https://in-my-life.p2sk8.workers.dev/) · [Source](https://github.com/p2sk8/in-my-life)
+
+Expenses, todos and a calendar in one web app.<br>Built with an AI coding agent.
+
+<img src="https://img.shields.io/badge/TypeScript-163673?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/TanStack%20Start-163673?style=flat-square&logo=tanstack&logoColor=white" alt="TanStack Start"> <img src="https://img.shields.io/badge/Tailwind%20CSS-163673?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Supabase-163673?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Cloudflare%20Workers-163673?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
+
+#### [Pics Paradise](https://p2sk8.github.io/Pics-Paradise/) · [Source](https://github.com/p2sk8/Pics-Paradise)
+
+An Unsplash-inspired gallery to browse, search and download photos.<br>My first React project, from 2023.
+
+<img src="https://img.shields.io/badge/React-163673?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/TypeScript-163673?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React%20Router-163673?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router">
 
 ### Competitive Programming Code Archive
 
