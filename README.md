@@ -32,6 +32,10 @@ An Unsplash-inspired gallery to browse, search and download photos.<br>My first 
 
 <img src="https://img.shields.io/badge/React-163673?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/TypeScript-163673?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React%20Router-163673?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router">
 
+### Open Source
+
+- **[grokking_algorithms #290](https://github.com/egonSchiele/grokking_algorithms/pull/290)** (merged): added a runnable Python version of the recursion chapter's "find the key in nested boxes" example to the code for the book *Grokking Algorithms*.
+
 ### Competitive Programming Code Archive
 
 - **[posncom](https://github.com/p2sk8/posncom)**: 200+ C++ solutions from my POSN Computer Olympiad training, including problems from CSES, Codeforces and programming.in.th.
