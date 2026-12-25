@@ -26,6 +26,18 @@ Expenses, todos and a calendar in one web app.<br>Built with an AI coding agent.
 
 <img src="https://img.shields.io/badge/TypeScript-163673?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/TanStack%20Start-163673?style=flat-square&logo=tanstack&logoColor=white" alt="TanStack Start"> <img src="https://img.shields.io/badge/Tailwind%20CSS-163673?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Supabase-163673?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Cloudflare%20Workers-163673?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
 
+#### WhereIsPP · [Source](https://github.com/p2sk8/WhereIsPP)
+
+A Mac launcher for opening apps and files, doing quick maths and looking up words.<br>Built with an AI coding agent.
+
+<img src="https://img.shields.io/badge/Swift-163673?style=flat-square&logo=swift&logoColor=white" alt="Swift"> <img src="https://img.shields.io/badge/SwiftUI-163673?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI"> <img src="https://img.shields.io/badge/AppKit-163673?style=flat-square&logo=apple&logoColor=white" alt="AppKit">
+
+#### Punpun Me Token · [Source](https://github.com/p2sk8/punpun-me-token)
+
+A Mac menu bar app that shows how much of my Claude and Antigravity limits I've used.<br>Built with an AI coding agent.
+
+<img src="https://img.shields.io/badge/Swift-163673?style=flat-square&logo=swift&logoColor=white" alt="Swift"> <img src="https://img.shields.io/badge/SwiftUI-163673?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI">
+
 #### [Pics Paradise](https://p2sk8.github.io/Pics-Paradise/) · [Source](https://github.com/p2sk8/Pics-Paradise)
 
 An Unsplash-inspired gallery to browse, search and download photos.<br>My first React project, from 2023.
